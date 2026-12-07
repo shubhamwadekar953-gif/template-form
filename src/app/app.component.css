@@ -1,0 +1,170 @@
+
+/* ===== PAGE BACKGROUND ===== */
+
+:host {
+  display: block;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% 20%, #263c72 0%, transparent 35%),
+    radial-gradient(circle at 90% 80%, #542d80 0%, transparent 35%),
+    linear-gradient(135deg, #10172d, #182746 55%, #111a32);
+  padding: 65px 0;
+}
+
+/* ===== MAIN CONTAINER ===== */
+
+.container {
+  max-width: 1140px;
+}
+
+/* ===== FORM CARD ===== */
+
+form {
+  position: relative;
+  background: #ffffff;
+  padding: 42px 40px;
+  border-radius: 24px;
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.30),
+    0 5px 15px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+/* ===== FORM HEADING ===== */
+
+form h1.alert {
+  background: transparent !important;
+  border: none !important;
+  color: #192544 !important;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  padding: 0 0 20px;
+  margin-bottom: 30px;
+  border-radius: 0 !important;
+  position: relative;
+}
+
+form h1.alert::after {
+  content: "";
+  display: block;
+  width: 65px;
+  height: 4px;
+  background: linear-gradient(90deg, #6658ed, #a855f7);
+  border-radius: 10px;
+  margin: 15px auto 0;
+}
+
+/* ===== LABELS ===== */
+
+form label {
+  display: block;
+  color: #253454;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  letter-spacing: 0.2px;
+}
+
+/* ===== INPUT FIELDS ===== */
+
+form .form-control {
+  height: 55px;
+  padding: 12px 17px;
+  border: 1.5px solid #e1e6f0;
+  border-radius: 12px;
+  background: #f7f9fd;
+  color: #192544;
+  font-size: 15px;
+  font-weight: 500;
+  box-shadow: none;
+  transition: all 0.3s ease;
+}
+
+form .form-control:hover {
+  border-color: #b7b0f8;
+  background: #ffffff;
+}
+
+form .form-control:focus {
+  border-color: #6959ed;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(105, 89, 237, 0.13);
+  outline: none;
+}
+
+form .form-control::placeholder {
+  color: #a5afc1;
+  font-weight: 400;
+}
+
+/* ===== VALIDATION MESSAGES ===== */
+
+form strong.text-danger {
+  display: block;
+  margin-top: 9px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #e04458 !important;
+}
+
+/* ===== SUBMIT BUTTON ===== */
+
+form .btn-primary {
+  width: 100%;
+  height: 56px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(110deg, #5145df, #8054e9);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  box-shadow: 0 8px 20px rgba(91, 72, 222, 0.25);
+  transition: all 0.3s ease;
+}
+
+form .btn-primary:hover {
+  background: linear-gradient(110deg, #4034c5, #7040d7);
+  transform: translateY(-3px);
+  box-shadow: 0 13px 25px rgba(91, 72, 222, 0.35);
+}
+
+form .btn-primary:active {
+  transform: translateY(0);
+}
+
+form .btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+  :host {
+    padding: 35px 0;
+  }
+
+  form {
+    padding: 30px 22px;
+    border-radius: 18px;
+  }
+
+  form h1.alert {
+    font-size: 27px;
+  }
+}
+
+@media (max-width: 480px) {
+  form {
+    padding: 25px 18px;
+  }
+
+  form .form-control {
+    height: 50px;
+  }
+}
